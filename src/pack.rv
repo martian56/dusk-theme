@@ -92,7 +92,7 @@ fun clamp(x: int, lo: int, hi: int) -> int {
 fun hex2(n: int) -> str {
     let digits = "0123456789abcdef"
     let v = clamp(n, 0, 255)
-    return digits.char_at(v / 16) + digits.char_at(v % 16)
+    return digits.char_at(v div 16) + digits.char_at(v % 16)
 }
 
 // A color from hue (0 to 359), saturation and lightness (0 to 100).
