@@ -1,5 +1,5 @@
 name = "theme"
-version = "0.4.0"
+version = "0.6.0"
 description = "Twenty themes for dusk, a gallery, and themes for your mood and the hour"
 themes = "themes"
 command = "./target/raven-out/dusk-theme"
